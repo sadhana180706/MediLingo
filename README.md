@@ -129,10 +129,5 @@ If you have ideas to improve multilingual interaction, healthcare accessibility,
 
 Medi Lingo is a healthcare accessibility and consultation-support project. AI-assisted symptom processing is not a substitute for professional medical diagnosis. Medical decisions and prescriptions must be made by qualified healthcare professionals.
 
-## 📄 License
-
-Add an appropriate open-source license before distributing or reusing this project.
-
----
 
 **MEDI LINGO — Healthcare Without Language Barriers. ❤️**
